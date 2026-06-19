@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="iPhone 17 Pro Max">
+  <defs>
+    <linearGradient id="ipFrame" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a4756"/>
+      <stop offset="1" stop-color="#11202e"/>
+    </linearGradient>
+    <linearGradient id="ipScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1ab6f5"/>
+      <stop offset="1" stop-color="#0a6fa6"/>
+    </linearGradient>
+    <radialGradient id="ipGlow" cx="0.5" cy="0.32" r="0.7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="200" cy="276" rx="78" ry="11" fill="#0a6fa6" opacity="0.12"/>
+  <!-- phone body -->
+  <rect x="148" y="26" width="104" height="248" rx="26" fill="url(#ipFrame)"/>
+  <rect x="148" y="26" width="104" height="248" rx="26" fill="none" stroke="#000" stroke-opacity="0.15" stroke-width="1"/>
+  <!-- screen -->
+  <rect x="155" y="33" width="90" height="234" rx="20" fill="url(#ipScreen)"/>
+  <rect x="155" y="33" width="90" height="234" rx="20" fill="url(#ipGlow)"/>
+  <!-- dynamic island -->
+  <rect x="184" y="44" width="32" height="9" rx="4.5" fill="#0b1722"/>
+  <!-- side buttons -->
+  <rect x="145" y="78" width="3" height="20" rx="1.5" fill="#283543"/>
+  <rect x="145" y="104" width="3" height="30" rx="1.5" fill="#283543"/>
+  <rect x="252" y="92" width="3" height="40" rx="1.5" fill="#283543"/>
+  <!-- camera dots (faint, hint of pro camera) -->
+  <circle cx="171" cy="70" r="4" fill="#ffffff" opacity="0.85"/>
+  <circle cx="171" cy="70" r="1.6" fill="#0a6fa6"/>
+</svg>

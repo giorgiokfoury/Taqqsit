@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Taqqsit — Buy the latest phones, tablets, TVs and home appliances now and pay in easy monthly installments. Flexible plans, fast approval, no hassle." />
+  <title>Taqqsit — Buy Now, Pay Monthly</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== Navbar ===== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" aria-label="Taqqsit home">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <defs>
+            <linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#0ba9ed" />
+              <stop offset="1" stop-color="#1ab6f5" />
+            </linearGradient>
+          </defs>
+          <rect width="40" height="40" rx="12" fill="url(#logoGrad)" />
+          <path d="M20 11a9 9 0 1 1-9 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+          <circle cx="20" cy="11" r="2.4" fill="#fff" />
+        </svg>
+        <span class="brand-name">taqqsit</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary">
+        <a href="#how" data-i18n="navHow">How it works</a>
+        <a href="#categories" data-i18n="navCategories">Categories</a>
+        <a href="#plans" data-i18n="navPlans">Plans</a>
+        <a href="#benefits" data-i18n="navBenefits">Benefits</a>
+        <a href="#offers" data-i18n="navOffers">Offers</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+
+        <!-- actions shown inside the mobile menu only -->
+        <div class="menu-actions">
+          <button class="lang-toggle lang-toggle-menu" data-i18n="lang">عربي</button>
+          <a href="#" class="btn btn-outline btn-block" data-i18n="signin">Sign in</a>
+          <a href="#categories" class="btn btn-primary btn-block" data-i18n="shop">Shop now</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="lang-toggle" aria-label="Switch language" data-i18n="lang">عربي</button>
+        <a href="#" class="btn btn-ghost" data-i18n="signin">Sign in</a>
+        <a href="#categories" class="btn btn-primary" data-i18n="shop">Shop now</a>
+        <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="pill">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 4 14 11 14 10 22 19 10 12 10 13 2" /></svg>
+            <span data-i18n="heroPill">Approved in minutes</span>
+          </span>
+          <h1><span data-i18n="heroTitle1">Buy now.</span><br /><span class="accent" data-i18n="heroTitle2">Pay monthly.</span></h1>
+          <p class="lead" data-i18n="heroLead">
+            Get the latest phones, tablets, TVs and home appliances today and
+            split the cost into easy monthly installments — no stress, no surprises.
+          </p>
+          <div class="hero-cta">
+            <a href="#categories" class="btn btn-primary btn-lg" data-i18n="heroCta1">Start shopping</a>
+            <a href="#how" class="btn btn-outline btn-lg" data-i18n="heroCta2">How it works</a>
+          </div>
+          <ul class="hero-trust">
+            <li><strong>30+</strong> <span data-i18n="heroStat1">brands</span></li>
+            <li><strong>9</strong> <span data-i18n="heroStat2">month plans</span></li>
+            <li><strong>100%</strong> <span data-i18n="heroStat3">online</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="price-card floating">
+            <div class="price-card-top">
+              <span class="device-icon">
+                <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5" /><line x1="10" y1="18.5" x2="14" y2="18.5" /></svg>
+              </span>
+              <div>
+                <p class="device-name">iPhone 17 Pro Max</p>
+                <p class="device-meta" data-i18n="deviceMeta">New · 256 GB</p>
+              </div>
+            </div>
+            <div class="price-row">
+              <div>
+                <p class="price-label" data-i18n="priceLabel">Pay monthly</p>
+                <p class="price-big">$241<span>/mo</span></p>
+              </div>
+              <span class="price-badge" data-i18n="priceBadge">9 months</span>
+            </div>
+            <a href="#categories" class="btn btn-primary btn-block" data-i18n="pricePlan">Get this plan</a>
+          </div>
+
+          <div class="mini-card mini-1 floating-slow">
+            <span class="mini-ic">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><polyline points="8.5 12 11 14.5 15.5 9.5" /></svg>
+            </span>
+            <div><strong data-i18n="mini1Title">Instant approval</strong><small data-i18n="mini1Sub">No paperwork</small></div>
+          </div>
+          <div class="mini-card mini-2 floating-slow">
+            <span class="mini-ic">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" /><polyline points="9 12 11.5 14.5 16 9.5" /></svg>
+            </span>
+            <div><strong data-i18n="mini2Title">Secure checkout</strong><small data-i18n="mini2Sub">Encrypted</small></div>
+          </div>
+          <div class="hero-blob" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Logos / trust strip ===== -->
+    <section class="trust-strip">
+      <div class="container">
+        <p class="trust-label" data-i18n="trustLabel">Shop top brands you already love</p>
+        <div class="logo-row">
+          <span>Apple</span><span>Samsung</span><span>LG</span>
+          <span>Hisense</span><span>Dreame</span><span>Beko</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Categories / Services ===== -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="catEyebrow">What you can get</span>
+          <h2 data-i18n="catTitle">Everything for your pocket &amp; your home</h2>
+          <p data-i18n="catLead">Browse thousands of products across the categories people love most — all available on monthly installments.</p>
+        </div>
+
+        <div class="card-grid">
+          <article class="cat-card reveal">
+            <span class="cat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="2.5" /><line x1="10" y1="18.5" x2="14" y2="18.5" /></svg></span>
+            <h3 data-i18n="cat1Title">Mobile Phones</h3>
+            <p data-i18n="cat1Desc">iPhone, Galaxy &amp; more — newest models on easy plans.</p>
+            <a href="#" class="card-link" data-i18n="explore">Explore →</a>
+          </article>
+          <article class="cat-card reveal">
+            <span class="cat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="2.5" width="16" height="19" rx="2.5" /><line x1="10.5" y1="18.5" x2="13.5" y2="18.5" /></svg></span>
+            <h3 data-i18n="cat2Title">Tablets</h3>
+            <p data-i18n="cat2Desc">iPad Pro, iPad Air and tablets for work and play.</p>
+            <a href="#" class="card-link" data-i18n="explore">Explore →</a>
+          </article>
+          <article class="cat-card reveal">
+            <span class="cat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="12.5" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg></span>
+            <h3 data-i18n="cat3Title">TVs</h3>
+            <p data-i18n="cat3Desc">4K &amp; smart TVs from Samsung and LG.</p>
+            <a href="#" class="card-link" data-i18n="explore">Explore →</a>
+          </article>
+          <article class="cat-card reveal">
+            <span class="cat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="6.5" width="20" height="11" rx="5.5" /><line x1="6" y1="12" x2="10" y2="12" /><line x1="8" y1="10" x2="8" y2="14" /><circle cx="15.5" cy="11" r="0.6" /><circle cx="18" cy="13" r="0.6" /></svg></span>
+            <h3 data-i18n="cat4Title">Gaming</h3>
+            <p data-i18n="cat4Desc">Consoles and gear to level up your setup.</p>
+            <a href="#" class="card-link" data-i18n="explore">Explore →</a>
+          </article>
+          <article class="cat-card reveal">
+            <span class="cat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="3" /><circle cx="12" cy="15" r="3.2" /><circle cx="12" cy="6.5" r="1" /></svg></span>
+            <h3 data-i18n="cat5Title">Audio</h3>
+            <p data-i18n="cat5Desc">Soundbars, party speakers and more.</p>
+            <a href="#" class="card-link" data-i18n="explore">Explore →</a>
+          </article>
+          <article class="cat-card reveal">
+            <span class="cat-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8" /><path d="M5 10v10h14V10" /><line x1="10" y1="20" x2="10" y2="14" /><line x1="14" y1="20" x2="14" y2="14" /></svg></span>
+            <h3 data-i18n="cat6Title">Home Appliances</h3>
+            <p data-i18n="cat6Desc">Washers, ACs, fridges, vacuums &amp; coffee machines.</p>
+            <a href="#" class="card-link" data-i18n="explore">Explore →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Featured installment plans ===== -->
+    <section class="section section-alt" id="plans">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="plansEyebrow">Top picks</span>
+          <h2 data-i18n="plansTitle">Featured installment plans</h2>
+          <p data-i18n="plansLead">Real products, real monthly prices. Pick a plan and check out in minutes.</p>
+        </div>
+
+        <div class="product-grid">
+          <!-- Product 1 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <span class="product-badge" data-i18n="badgePopular">Popular</span>
+              <img class="product-img" src="assets/iphone-17-pro-max.svg" alt="iPhone 17 Pro Max"
+                   loading="lazy" onerror="this.closest('.product-media').classList.add('no-img')" />
+              <span class="product-ph" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2.5" /><line x1="10" y1="18.5" x2="14" y2="18.5" /></svg>
+                <small>assets/iphone-17-pro-max.svg</small>
+              </span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">iPhone 17 Pro Max</h3>
+              <div class="product-specs">
+                <span class="spec" data-i18n="condNew">New</span>
+                <span class="spec">256 GB</span>
+              </div>
+              <div class="product-price">
+                <div class="price-left">
+                  <p class="full-price"><span data-i18n="labelFull">Full price</span> <strong>$1,729</strong></p>
+                  <p class="mo-price">$241<span>/mo</span></p>
+                </div>
+                <span class="plan-badge" data-i18n="plan9">9-month plan</span>
+              </div>
+              <a href="#" class="btn btn-primary btn-block" data-i18n="viewPlan">View plan</a>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img class="product-img" src="assets/smart-tv.svg" alt="Samsung Crystal UHD 4K Smart TV"
+                   loading="lazy" onerror="this.closest('.product-media').classList.add('no-img')" />
+              <span class="product-ph" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="12.5" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg>
+                <small>assets/smart-tv.svg</small>
+              </span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">Samsung Crystal UHD 4K TV</h3>
+              <div class="product-specs">
+                <span class="spec" data-i18n="condNew">New</span>
+                <span class="spec">65"</span>
+              </div>
+              <div class="product-price">
+                <div class="price-left">
+                  <p class="full-price"><span data-i18n="labelFull">Full price</span> <strong>$1,009</strong></p>
+                  <p class="mo-price">$112<span>/mo</span></p>
+                </div>
+                <span class="plan-badge" data-i18n="plan9">9-month plan</span>
+              </div>
+              <a href="#" class="btn btn-primary btn-block" data-i18n="viewPlan">View plan</a>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card reveal">
+            <div class="product-media">
+              <img class="product-img" src="assets/party-speaker.svg" alt="LG XBOOM RNC9 Wireless Party Speaker"
+                   loading="lazy" onerror="this.closest('.product-media').classList.add('no-img')" />
+              <span class="product-ph" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="3" /><circle cx="12" cy="15" r="3.2" /><circle cx="12" cy="6.5" r="1" /></svg>
+                <small>assets/party-speaker.svg</small>
+              </span>
+            </div>
+            <div class="product-body">
+              <h3 class="product-name">LG XBOOM RNC9 Party Speaker</h3>
+              <div class="product-specs">
+                <span class="spec" data-i18n="condNew">New</span>
+                <span class="spec" data-i18n="spec3Way">3-way system</span>
+              </div>
+              <div class="product-price">
+                <div class="price-left">
+                  <p class="full-price"><span data-i18n="labelFull">Full price</span> <strong>$486</strong></p>
+                  <p class="mo-price">$81<span>/mo</span></p>
+                </div>
+                <span class="plan-badge" data-i18n="plan6">6-month plan</span>
+              </div>
+              <a href="#" class="btn btn-primary btn-block" data-i18n="viewPlan">View plan</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== How it works ===== -->
+    <section class="section section-alt" id="how">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="howEyebrow">Simple by design</span>
+          <h2 data-i18n="howTitle">How Taqqsit works</h2>
+          <p data-i18n="howLead">From cart to checkout in four easy steps. No banks, no long forms.</p>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step-num">1</span>
+            <h3 data-i18n="step1Title">Pick your product</h3>
+            <p data-i18n="step1Desc">Choose from phones, appliances and bundle offers across every category.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">2</span>
+            <h3 data-i18n="step2Title">Choose a plan</h3>
+            <p data-i18n="step2Desc">Select an installment plan that fits your budget — typically 6 to 9 months.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">3</span>
+            <h3 data-i18n="step3Title">Get approved fast</h3>
+            <p data-i18n="step3Desc">Quick online verification with a decision in minutes — no paperwork.</p>
+          </div>
+          <div class="step reveal">
+            <span class="step-num">4</span>
+            <h3 data-i18n="step4Title">Enjoy &amp; pay monthly</h3>
+            <p data-i18n="step4Desc">Receive your product and pay in simple, predictable monthly amounts.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Benefits ===== -->
+    <section class="section" id="benefits">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="benEyebrow">Why Taqqsit</span>
+          <h2 data-i18n="benTitle">Built to make big buys easy</h2>
+          <p data-i18n="benLead">We turn one large price tag into a plan that fits your life.</p>
+        </div>
+
+        <div class="benefit-grid">
+          <div class="benefit reveal">
+            <span class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5" /><line x1="2.5" y1="9.5" x2="21.5" y2="9.5" /><line x1="6" y1="15" x2="10" y2="15" /></svg></span>
+            <h3 data-i18n="ben1Title">Flexible installments</h3>
+            <p data-i18n="ben1Desc">Spread the cost over months with clear, fixed payments you can plan around.</p>
+          </div>
+          <div class="benefit reveal">
+            <span class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><polygon points="13 2 4 14 11 14 10 22 19 10 12 10 13 2" /></svg></span>
+            <h3 data-i18n="ben2Title">Fast approval</h3>
+            <p data-i18n="ben2Desc">Apply online and get a quick decision — no branch visits, no waiting in line.</p>
+          </div>
+          <div class="benefit reveal">
+            <span class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l1 13H5z" /><path d="M9 7a3 3 0 0 1 6 0" /></svg></span>
+            <h3 data-i18n="ben3Title">Huge selection</h3>
+            <p data-i18n="ben3Desc">30+ brands across phones, tablets, TVs, audio and home appliances.</p>
+          </div>
+          <div class="benefit reveal">
+            <span class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z" /><polyline points="9 12 11.5 14.5 16 9.5" /></svg></span>
+            <h3 data-i18n="ben4Title">Safe &amp; transparent</h3>
+            <p data-i18n="ben4Desc">Secure checkout and upfront pricing — what you see is what you pay.</p>
+          </div>
+          <div class="benefit reveal">
+            <span class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1" /><path d="M5 12v9h14v-9" /><line x1="12" y1="8" x2="12" y2="21" /><path d="M12 8C12 8 11 3.5 8.3 3.5 6.5 3.5 6 6 7 7c.8.8 5 1 5 1z" /><path d="M12 8c0 0 1-4.5 3.7-4.5C17.5 3.5 18 6 17 7c-.8.8-5 1-5 1z" /></svg></span>
+            <h3 data-i18n="ben5Title">Exclusive bundles</h3>
+            <p data-i18n="ben5Desc">Save more with seasonal deals like our Summer &amp; World Cup 2026 offers.</p>
+          </div>
+          <div class="benefit reveal">
+            <span class="benefit-icon"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z" /><circle cx="12" cy="10" r="2.5" /></svg></span>
+            <h3 data-i18n="ben6Title">Available near you</h3>
+            <p data-i18n="ben6Desc">Find great deals on new and trusted products available in your area.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Offers / CTA banner ===== -->
+    <section class="section" id="offers">
+      <div class="container">
+        <div class="cta-banner reveal">
+          <div class="cta-banner-text">
+            <span class="eyebrow eyebrow-light" data-i18n="ctaEyebrow">Limited-time bundles</span>
+            <h2 data-i18n="ctaTitle">Get a TV + the latest iPhone from one monthly plan</h2>
+            <p data-i18n="ctaLead">Mix and match top products in a single installment. Discover Summer Offers and World Cup 2026 bundles starting at just <strong>$199/mo</strong>.</p>
+            <a href="#categories" class="btn btn-light btn-lg" data-i18n="ctaBtn">View all offers</a>
+          </div>
+          <div class="cta-banner-cards">
+            <div class="offer-chip"><span data-i18n="offer1">Smart TV + iPhone 17</span><span class="offer-price">$199/mo</span></div>
+            <div class="offer-chip"><span data-i18n="offer2">Portable AC + iPhone 17 Pro</span><span class="offer-price">$275/mo</span></div>
+            <div class="offer-chip"><span data-i18n="offer3">Party Speaker + iPhone 17</span><span class="offer-price">$276/mo</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section section-alt" id="faq">
+      <div class="container container-narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="faqEyebrow">Good to know</span>
+          <h2 data-i18n="faqTitle">Frequently asked questions</h2>
+        </div>
+
+        <div class="faq">
+          <details class="faq-item reveal">
+            <summary data-i18n="faq1Q">What is Taqqsit?</summary>
+            <p data-i18n="faq1A">Taqqsit lets you buy mobile devices and home appliances now and pay for them in easy monthly installments instead of all at once.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq2Q">How long are the installment plans?</summary>
+            <p data-i18n="faq2A">Most plans run from 6 to 9 months, depending on the product and offer you choose.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq3Q">How fast can I get approved?</summary>
+            <p data-i18n="faq3A">Approval is online and usually takes just a few minutes — no lengthy paperwork required.</p>
+          </details>
+          <details class="faq-item reveal">
+            <summary data-i18n="faq4Q">What products can I buy?</summary>
+            <p data-i18n="faq4A">Phones, tablets, TVs, gaming, audio, plus appliances like washing machines, ACs, fridges, vacuums and coffee machines.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand brand-footer">
+          <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <defs>
+              <linearGradient id="logoGradFoot" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0ba9ed" />
+                <stop offset="1" stop-color="#1ab6f5" />
+              </linearGradient>
+            </defs>
+            <rect width="40" height="40" rx="12" fill="url(#logoGradFoot)" />
+            <path d="M20 11a9 9 0 1 1-9 9" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" />
+            <circle cx="20" cy="11" r="2.4" fill="#fff" />
+          </svg>
+          <span class="brand-name">taqqsit</span>
+        </a>
+        <p data-i18n="footAbout">Buy now, pay monthly. The easy way to get the products you love across the region.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17" cy="7" r="1.2" /></svg></a>
+          <a href="#" aria-label="Facebook"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 8h2.5V4.5H15C12.8 4.5 11 6.3 11 8.5V11H8.5v3.5H11V21h3.5v-6.5H17L17.5 11H14.5V8.8c0-.5.3-.8.5-.8z" /></svg></a>
+          <a href="#" aria-label="X"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4L4 20" /></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footShop">Shop</h4>
+        <a href="#categories" data-i18n="cat1Title">Mobile Phones</a>
+        <a href="#categories" data-i18n="footTabletsTvs">Tablets &amp; TVs</a>
+        <a href="#categories" data-i18n="cat6Title">Home Appliances</a>
+        <a href="#offers" data-i18n="navOffers">Offers</a>
+      </div>
+
+      <div class="footer-col">
+        <h4 data-i18n="footCompany">Company</h4>
+        <a href="#" data-i18n="footAboutUs">About us</a>
+        <a href="#" data-i18n="footContact">Contact us</a>
+        <a href="#faq" data-i18n="navFaq">FAQ</a>
+        <a href="#" data-i18n="footCareers">Careers</a>
+      </div>
+
+      <div class="footer-col footer-news">
+        <h4 data-i18n="footNewsTitle">Stay in the loop</h4>
+        <p data-i18n="footNewsLead">Get the latest deals straight to your inbox.</p>
+        <form class="news-form" id="newsForm">
+          <input type="email" placeholder="Your email" required aria-label="Email" data-i18n-ph="footEmail" />
+          <button type="submit" class="btn btn-primary" data-i18n="footJoin">Join</button>
+        </form>
+        <p class="news-msg" id="newsMsg" data-i18n="footThanks" hidden>Thanks — you're subscribed!</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="year"></span> <span data-i18n="brandWord">Taqqsit</span><span data-i18n="footRights"> · All rights reserved.</span></p>
+      <div class="footer-bottom-links">
+        <a href="#" data-i18n="footPrivacy">Privacy</a>
+        <a href="#" data-i18n="footTerms">Terms</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

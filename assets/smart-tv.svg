@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Samsung Crystal UHD 4K TV">
+  <defs>
+    <linearGradient id="tvScreen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1ab6f5"/>
+      <stop offset="0.55" stop-color="#0a6fa6"/>
+      <stop offset="1" stop-color="#0c3f63"/>
+    </linearGradient>
+    <linearGradient id="tvFrame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a3744"/>
+      <stop offset="1" stop-color="#10202c"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="268" rx="120" ry="12" fill="#0a6fa6" opacity="0.12"/>
+  <!-- bezel -->
+  <rect x="44" y="40" width="312" height="186" rx="12" fill="url(#tvFrame)"/>
+  <!-- screen -->
+  <rect x="54" y="50" width="292" height="166" rx="6" fill="url(#tvScreen)"/>
+  <!-- abstract 4K content -->
+  <circle cx="120" cy="120" r="34" fill="#ffffff" opacity="0.18"/>
+  <rect x="170" y="150" width="150" height="46" rx="8" fill="#ffffff" opacity="0.14"/>
+  <polygon points="300,70 330,120 270,120" fill="#ffffff" opacity="0.16"/>
+  <text x="200" y="140" text-anchor="middle" font-family="Arial, sans-serif" font-size="38" font-weight="700" fill="#ffffff" opacity="0.9">4K</text>
+  <!-- stand -->
+  <rect x="192" y="226" width="16" height="22" fill="#1d2b37"/>
+  <rect x="150" y="248" width="100" height="9" rx="4.5" fill="#243340"/>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="LG XBOOM Party Speaker">
+  <defs>
+    <linearGradient id="spBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a3744"/>
+      <stop offset="1" stop-color="#0f1d29"/>
+    </linearGradient>
+    <radialGradient id="spWoofer" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#0a6fa6"/>
+      <stop offset="0.7" stop-color="#13222e"/>
+      <stop offset="1" stop-color="#0b1722"/>
+    </radialGradient>
+    <linearGradient id="spLed" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#1ab6f5"/>
+      <stop offset="1" stop-color="#0ba9ed"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="200" cy="272" rx="70" ry="10" fill="#0a6fa6" opacity="0.12"/>
+  <!-- body -->
+  <rect x="146" y="34" width="108" height="232" rx="16" fill="url(#spBody)"/>
+  <!-- LED accent ring around top -->
+  <rect x="152" y="44" width="96" height="6" rx="3" fill="url(#spLed)" opacity="0.9"/>
+  <!-- tweeter -->
+  <circle cx="200" cy="78" r="14" fill="#0b1722" stroke="#33414e" stroke-width="2"/>
+  <circle cx="200" cy="78" r="4" fill="#1ab6f5"/>
+  <!-- main woofer -->
+  <circle cx="200" cy="158" r="46" fill="url(#spWoofer)" stroke="#33414e" stroke-width="2"/>
+  <circle cx="200" cy="158" r="30" fill="none" stroke="#0ba9ed" stroke-width="2" opacity="0.5"/>
+  <circle cx="200" cy="158" r="14" fill="#0b1722"/>
+  <circle cx="200" cy="158" r="5" fill="#1ab6f5"/>
+  <!-- control bar -->
+  <rect x="166" y="226" width="68" height="10" rx="5" fill="#0b1722"/>
+  <circle cx="178" cy="231" r="2.5" fill="#1ab6f5"/>
+  <circle cx="200" cy="231" r="2.5" fill="#33414e"/>
+  <circle cx="222" cy="231" r="2.5" fill="#33414e"/>
+</svg>
